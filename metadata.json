@@ -1,0 +1,7 @@
+{
+  "name": "Shred-Rack",
+  "description": "High-accountability bodyweight fitness tracker focused on discipline, ritual consistency, and identity-based transformation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
